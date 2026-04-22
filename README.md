@@ -48,14 +48,6 @@ Server runs at: `http://localhost:4000`
 npm test
 ```
 
-### 7. Frontend setup (optional)
-```bash
-cd frontend
-npm install
-npm run dev
-```
-
----
 
 ## Sample Seed Credentials
 
